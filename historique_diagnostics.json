@@ -1,0 +1,246 @@
+[
+  {
+    "date": "2025-12-04 18:51:06",
+    "type": "Grippe/Rhume",
+    "symptomes": {
+      "fievre": 1,
+      "fatigue": 1,
+      "toux": 1,
+      "courbatures": 1
+    },
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-04 18:53:41",
+    "type": "Grippe/Rhume",
+    "symptomes": {
+      "fievre": 1,
+      "fatigue": 0,
+      "toux": 1,
+      "courbatures": 1
+    },
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 18:35:21",
+    "type": "Grippe/Rhume",
+    "symptomes": {
+      "fievre": 1,
+      "fatigue": 1,
+      "toux": 1,
+      "courbatures": 1
+    },
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 18:40:06",
+    "type": "Grippe/Rhume",
+    "symptomes": {
+      "fievre": 0,
+      "fatigue": 0,
+      "toux": 1,
+      "courbatures": 0
+    },
+    "resultat": "Rhume",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 18:47:57",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 18:48:31",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 18.0,
+      "tension": 110.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:11:02",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:11:38",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:12:10",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:14:40",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:16:41",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 35.0,
+      "tension": 115.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-15 19:22:09",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 22.0,
+      "tension": 110.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:11:01",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:12:16",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 55.0,
+      "tension": 15.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:21:21",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:21:43",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 22.0,
+      "tension": 63.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:52:43",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 18:53:08",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 55.0,
+      "tension": 55.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 19:47:52",
+    "type": "Grippe/Rhume",
+    "symptomes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "resultat": "Grippe",
+    "probabilite": 100.0
+  },
+  {
+    "date": "2025-12-20 19:49:35",
+    "type": "Cardiaque",
+    "symptomes": {
+      "age": 50.0,
+      "tension": 120.0
+    },
+    "resultat": "Risque Faible",
+    "probabilite": 100.0
+  }
+]
